@@ -322,14 +322,14 @@ The same rules apply from discovery to operations. Consistency is maintained by 
 
 ### 8.1 Stage gates
 
-| Stage | Required before advancing |
+| Stage | Required before advancing |                          
 |---|---|
-| Discovery | Requirements clarified, scope agreed, risks noted |
-| Architecture | ADRs written and approved for major decisions |
+| Discovery | Requirements clarified, scope agreed, risks noted  |
+| Architecture | ADRs written and approved for major decisions  |
 | Implementation | Definition of Ready met; changes follow §3–§5 |
 | Verification | Tests actually run (§6); security reviewed (§5) |
 | Review | PR reviewed per §7; docs updated per §4 |
-| Delivery | Definition of Done met (§2.4); runbook/rollback documented |
+| Delivery | Definition of Done met (§2.4); runbook/rollback documented | 
 
 ### 8.2 Consistency mechanisms
 
